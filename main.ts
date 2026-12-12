@@ -4,15 +4,17 @@
 // surviving everyday adult life. 30 candidates were authored
 // and script-counted in the build session and scored twice in
 // the kit judge's criterion order plus a paste-verbatim trial.
-// The winning line picks a micro-chore the field had not used
-// (a tissue left in a pocket) and lands its one turn on the
-// final words, in loading-screen voice: 12 words, 71 chars,
-// inside the pre-registered ≤18-word / ≤115-char density target.
+// v1 (tissue/confetti) measured 47.4th percentile in round 2:
+// zero tissue titles did not save it from the laundry cluster.
+// v2 leaves laundry entirely for a bodily micro-indignity the
+// field barely uses (shower drain, 7/4,088 titles), landing
+// its turn on the final words: 12 words, 67 chars, inside the
+// pre-registered ≤18-word / ≤115-char density target.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const tip =
-  "Tip: Check your pockets before laundry; one tissue has " +
-  "a confetti mode.";
+  "Tip: Clear the shower drain before every shower " +
+  "becomes a foot spa.";
 
 const MAX_WORDS = 25;
 const MAX_CHARS = 160;
